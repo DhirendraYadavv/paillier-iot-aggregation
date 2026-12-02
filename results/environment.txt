@@ -1,0 +1,3 @@
+Windows-11-10.0.26200-SP0
+Intel64 Family 6 Model 165 Stepping 2, GenuineIntel
+python 3.14.3
