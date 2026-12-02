@@ -104,4 +104,4 @@ src/paillier_agg/benchmark.py  sweep, CSV, plots
 tests/test_protocol.py         correctness and attack tests
 Dockerfile, Makefile, requirements.txt
 ```
-Add a LICENSE (e.g. MIT) before publishing.
+
